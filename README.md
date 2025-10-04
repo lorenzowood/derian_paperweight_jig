@@ -16,6 +16,8 @@ This jig consists of five 3D-printed parts that work together to ensure perfect 
 4. **Paper Insertion Jig** - Centers the artwork on the sticky felt surface
 5. **Push Down Cup** - Applies even pressure to adhere the artwork to the felt
 
+<img width="938" height="721" alt="image" src="https://github.com/user-attachments/assets/4c6d77df-b399-4950-a5a1-a96b259f7fba" />
+
 ## Assembly Instructions
 
 1. **Cut the felt backing**: Place the felt cutting jig on your sticky-backed felt and cut closely around the inside edge with a sharp knife to create a circular piece.
