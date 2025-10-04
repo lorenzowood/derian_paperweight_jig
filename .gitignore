@@ -1,0 +1,15 @@
+# OpenSCAD
+*.stl
+*.off
+*.amf
+*.3mf
+*.dxf
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+*.bak
+*.swp
